@@ -29,7 +29,7 @@ freePolicy = mkMintingPolicyScript $$(PlutusTx.compile [|| mkWrappedFreePolicy |
 ------------------------------------- HELPER FUNCTIONS --------------------------------------------
 
 saveFreePolicy :: IO ()
-saveFreePolicy = writePolicyToFile "assets/plutus-scripts/free.plutus" freePolicy
+saveFreePolicy = writePolicyToFile "assets/native-scripts/free.plutus" freePolicy
 
 freeCurrencySymbol :: CurrencySymbol
 freeCurrencySymbol = currencySymbol freePolicy
